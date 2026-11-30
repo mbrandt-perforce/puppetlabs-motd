@@ -2,7 +2,7 @@
 
 require 'spec_helper_acceptance'
 
-describe 'Message of the day' do
+describe 'Message of the day', :aggregate_failures do
   context 'when static message from content' do
     pp = <<-PUPPETCODE
         class { motd:
