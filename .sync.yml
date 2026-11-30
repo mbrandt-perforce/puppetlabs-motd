@@ -22,10 +22,12 @@ spec/spec_helper.rb:
   unmanaged: false
 .github/workflows/auto_release.yml:
   unmanaged: false
+# The workflow templates do not support our Ruby version and build dependency inputs.
+# Keep these workflows local so pdk update preserves those inputs and platform exclusions.
 .github/workflows/ci.yml:
-  unmanaged: false
+  unmanaged: true
 .github/workflows/nightly.yml:
-  unmanaged: false
+  unmanaged: true
   cron: '5 4 * * *'
 .github/workflows/release.yml:
   unmanaged: false
